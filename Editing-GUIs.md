@@ -25,5 +25,24 @@ In this configuration you can say if you want that the background item should be
 
 ### Items Configuration Section
 The items configuration section is located in some of the GUIs and is used to add, remove and edit items.
-
-#### a
+#### Items Configuration Section : Name
+In this configuration you can change the name of the item
+#### Items Configuration Section : Slot
+In this configuration you can change the slot of the item in the GUI
+#### Items Configuration Section : Lore
+In this configuration you can change the lore of the item
+#### Items Configuration Section : Action
+In this configuration you can change the action that will run when you click in that item. Here is a list of them for each GUI:
+* need-work:
+    * salary - Get the salary of the player
+    * acceptwork- Accept the work
+    * none - Makes nothing
+* has-work:
+    * salary - Get the salary of the player
+    * none - Makes nothing
+#### Items Configuration Section : Material
+In this configuration you can change the material of the item
+#### Items Configuration Section : Item Data
+In this configuration you can change the Item Data of the background item. This item data only exists in 1.13x-.
+#### Items Configuration Section : Enchanted
+In this configuration you can change if you want the item enchanted or not [true=yes, false=no]
