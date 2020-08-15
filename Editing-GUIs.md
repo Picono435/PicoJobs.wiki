@@ -2,6 +2,8 @@ Here you will acess a small tutorial of how to edit all the guis of the plugin.
 
 First of all follow go to the plugin directory/settings/guis.yml and find the guis: configuration section. In that configuration section you will see all the GUIs of the plugin and you will be able to edit them.
 
+***
+
 ### Title
 In this configuration you can change the title of the GUI
 
