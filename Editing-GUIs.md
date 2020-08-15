@@ -25,3 +25,5 @@ In this configuration you can say if you want that the background item should be
 
 ### Items Configuration Section
 The items configuration section is located in some of the GUIs and is used to add, remove and edit items.
+
+#### a
