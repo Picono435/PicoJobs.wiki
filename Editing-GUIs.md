@@ -7,8 +7,12 @@ First of all follow go to the plugin directory/settings/guis.yml and find the gu
 ### Title
 In this configuration you can change the title of the GUI
 
+***
+
 ### Size
 In this configuration you can change the size of the GUI
+
+***
 
 ### Put Background Item
 This configuration allows you to add a background item. Put true for enable Background Item and false for don't enable ;)
