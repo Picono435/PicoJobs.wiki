@@ -1,4 +1,4 @@
-Our plugin have multiple configurations that you can use, in this page you will be found all the configurations that you can change (free and premium) and what they do.
+In this page you will learn how to edit, create and delete jobs!
 
 # Creating a Job
 Create a job is very easy you just need to follow the tutorial above.
