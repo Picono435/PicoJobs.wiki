@@ -1,4 +1,4 @@
-[discordImg]: https://img.shields.io/discord/736995586221277384.svg?logo=discord&label=Discord&colorB=7289DA
+[discordImg]: https://img.shields.io/discord/604323688761917471.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://discord.gg/wQj53Hy
 
 [spigotImg]: https://img.shields.io/static/v1?label=Download%20from%20Spigot&message=1.0-alpha&color=%3CCOLOR%3E
