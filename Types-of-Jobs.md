@@ -14,8 +14,8 @@ This type is fired when you break a block.
 Required fields:
 * blocks- The blocks that you want to be needed (it changes with the frequency)
 Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the blocks-whitelist will become the blacklist. [default = false, requires = blocks-whitelist]
-* blocks-whitelist - The blocks that you want to be broken
+* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the blocks-whitelist will become the blacklist. [default = false, requires = block-whitelist]
+* block-whitelist - The blocks that you want to be broken
 
 ### fishing
 This type is fired when you fish a fish.
