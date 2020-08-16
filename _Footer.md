@@ -4,11 +4,11 @@
 [jenkinsImg]: https://img.shields.io/badge/Download%20from-Jenkins-brightgreen.svg
 [jenkins]: http://ci.extendedclip.com/job/PlaceholderAPI/
 
-[licenseImg]: https://img.shields.io/github/license/PlaceholderAPI/PlaceholderAPI.svg
-[license]: https://github.com/PlaceholderAPI/PlaceholderAPI/blob/master/LICENSE
+[licenseImg]: https://img.shields.io/github/license/Picono435/PicoJobs.svg
+[license]: https://github.com/Picono435/PicoJobs/blob/master/LICENSE
 
-[issuesImg]: https://img.shields.io/github/issues-raw/PlaceholderAPI/PlaceholderAPI.svg?logo=github&logoColor=white
-[issues]: https://github.com/PlaceholderAPI/PlaceholderAPI/issues
+[issuesImg]: https://img.shields.io/github/issues-raw/Picono435/PicoJobs.svg?logo=github&logoColor=white
+[issues]: https://github.com/Picono435/PicoJobs/issues
 
 [versionImg]: https://img.shields.io/nexus/placeholderapi/me.clip/placeholderapi?server=https%3A%2F%2Frepo.extendedclip.com&label=API%20Version
 [plugin-page]: https://spigotmc.org/resources/6245
