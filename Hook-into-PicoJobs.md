@@ -7,16 +7,16 @@ Before you can actually make use of PicoJobs API, you first have to import it in
 
 ### Import using Maven
 
-`	<repositories>`
-		`<repository>`
-		    `<id>jitpack.io</id>`
-		    `<url>https://jitpack.io</url>`
-		`</repository>`
-	`</repositories>`
-	`<dependencies>`
-	    `<dependency>`
-	        `<groupId>com.gmail.picono435</groupId>`
-	        `<artifactId>picojobs</artifactId>`
-	        `<version>1.0-alpha</version>`
-	    `</dependency>`
-	`</dependencies>`
+`	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+	<dependencies>
+	    <dependency>
+	        <groupId>com.gmail.picono435</groupId>
+	        <artifactId>picojobs</artifactId>
+	        <version>1.0-alpha</version>
+	    </dependency>
+	</dependencies>`
