@@ -5,4 +5,6 @@
   * [Configuration](https://github.com/Picono435/PicoJobs/wiki/Configuration)
     * [Creating and Editing a Job](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job)
     * [Editing GUIs](https://github.com/Picono435/PicoJobs/wiki/Editing-GUIs)
+    * [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs)
+    * [Permissions](https://github.com/Picono435/PicoJobs/wiki/Permissions)
   * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
