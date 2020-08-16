@@ -2,7 +2,7 @@
 
   * [Home](https://github.com/Picono435/PicoJobs/wiki/Home)
   * [Installation](https://github.com/Picono435/PicoJobs/wiki/Installation)
-  * [Configuration](https://github.com/Picono435/PicoJobs/wiki/Configuration)
+  * [Configuration](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job)
     * [Creating and Editing a Job](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job)
     * [Editing GUIs](https://github.com/Picono435/PicoJobs/wiki/Editing-GUIs)
     * [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs)
