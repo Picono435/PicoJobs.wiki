@@ -14,8 +14,8 @@ This type is fired when you break a block.
 Required fields:
 * blocks- The blocks that you want to be needed (it changes with the frequency)
 Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the blocks-whitelist will become the blacklist. [default = false, requires = block-whitelist]
-* block-whitelist - The blocks that you want to be broken
+* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the block-whitelist will become the blacklist. [default = false, requires = block-whitelist]
+* block-whitelist - The blocks that you want to be broken (it will become blacklist if use-whitelist is setted to false)
 
 ### fishing
 This type is fired when you fish a fish.
@@ -25,7 +25,15 @@ Required fields:
 ### place
 This type is fired when you place a block.
 Required fields:
-* blocks- The blocks that you want to be needed (it changes with the frequency)
+* blocks - The blocks that you want to be needed (it changes with the frequency)
 Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the blocks-whitelist will become the blacklist. [default = false, requires = block-whitelist]
-* block-whitelist - The blocks that you want to be broken
+* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the block-whitelist will become the blacklist. [default = false, requires = block-whitelist]
+* block-whitelist - The blocks that you want to be placed (it will become blacklist if use-whitelist is setted to false)
+
+### craft
+This type is fired when you craft a item.
+Required fields:
+* items - The blocks that you want to be needed (it changes with the frequency)
+Optional fields:
+* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
+* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
