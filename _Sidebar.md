@@ -15,5 +15,5 @@
         * [Check if a player has a job](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#check-if-a-player-has-a-job)
         * [Get player job](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get-player-job)
         * [Get job by name](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get-job-by-name)
-        * [Get & Compare the job type](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#getting-the-managers)
-  * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get--compare-the-job-type)
+        * [Get & Compare the job type](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get--compare-the-job-type)
+  * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
