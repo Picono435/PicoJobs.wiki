@@ -22,7 +22,7 @@ This type is fired when you fish a fish.
 Required fields:
 * fish - The fish that you want to be needed (it changes with the frequency)
 
-**1.0-alpha-1 or later ONLY**
+## 1.0-alpha-1 or later ONLY
 
 ### place
 This type is fired when you place a block.
