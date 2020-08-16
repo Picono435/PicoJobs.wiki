@@ -56,14 +56,6 @@ Optional fields:
 * use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
 * item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
 
-### brewing
-This type is fired when you do a potion.
-Required fields:
-* items - The items that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
-
 ### enchanting
 This type is fired when you enchant a item.
 Required fields:
