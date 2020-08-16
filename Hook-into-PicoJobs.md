@@ -60,6 +60,6 @@ main: com.example.plugin.exampleplugin
 depend: [PicoJobs] # This is used, if your plugin requires PicoJobs.
 ```
 
-**Next page: ** [Using the API](https://github.com/Picono435/PicoJobs/wiki/Using-The-API)
+**Next page:** [Using the API](https://github.com/Picono435/PicoJobs/wiki/Using-The-API)
 
 _PS: This page was inspired in PlaceholderAPI Wiki._
