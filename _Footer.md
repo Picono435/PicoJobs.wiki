@@ -1,8 +1,8 @@
 [discordImg]: https://img.shields.io/discord/736995586221277384.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://discord.gg/wQj53Hy
 
-[jenkinsImg]: https://img.shields.io/badge/Download%20from-Jenkins-brightgreen.svg
-[jenkins]: http://ci.extendedclip.com/job/PlaceholderAPI/
+[spigotImg]: https://img.shields.io/static/v1?label=Download%20from%20Spigot&message=1.0-alpha&color=%3CCOLOR%3E
+[spigot]: https://www.spigotmc.org/resources/picojobs-free.82784/
 
 [licenseImg]: https://img.shields.io/github/license/Picono435/PicoJobs.svg
 [license]: https://github.com/Picono435/PicoJobs/blob/master/LICENSE
@@ -17,4 +17,4 @@
 >
 > [Main Page](https://github.com/Picono435/PicoJobs/wiki/Home) | [Installation](https://github.com/Picono435/PicoJobs/wiki/Installation) | [JavaDocs](http://javadocs.piconodev.tk/PicoJobs/) | [Hook into PicoJobs](https://github.com/Picono435/PicoJobs/wiki/Hook-into-PicoJobs)
 
-![versionImg] [![jenkinsImg]][jenkins] [![licenseImg]][license] [![issuesImg]][issues] [![discordImg]][discord]
+![versionImg] [![spigotImg]][spigot] [![licenseImg]][license] [![issuesImg]][issues] [![discordImg]][discord]
