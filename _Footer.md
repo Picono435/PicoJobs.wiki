@@ -10,8 +10,8 @@
 [issuesImg]: https://img.shields.io/github/issues-raw/Picono435/PicoJobs.svg?logo=github&logoColor=white
 [issues]: https://github.com/Picono435/PicoJobs/issues
 
-[versionImg]: https://img.shields.io/nexus/placeholderapi/me.clip/placeholderapi?server=https%3A%2F%2Frepo.extendedclip.com&label=API%20Version
-[plugin-page]: https://spigotmc.org/resources/6245
+[versionImg]: https://jitpack.io/v/Picono435/PicoJobs.svg
+[plugin-page]: https://jitpack.io/#Picono435/PicoJobs
 
 > Thanks for using PicoJobs
 >
