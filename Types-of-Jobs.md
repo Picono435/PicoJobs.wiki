@@ -75,4 +75,4 @@ Optional fields:
 ### milk
 This type is fired when you take milk from a cow.
 Required fields:
-* items - The items that you want to be needed (it changes with the frequency)
+* buckets - The buckets that you want to be needed (it changes with the frequency)
