@@ -11,6 +11,7 @@ Before you can actually make use of PicoJobs API, you first have to import it in
 
 ### Import using Maven
 To import PicoJobs API using maven, just add the following code to your pom.xml.
+Replace `VERSION` with the version in the top of this page.
 ```xml
     <repositories>
         <repository>
@@ -22,13 +23,14 @@ To import PicoJobs API using maven, just add the following code to your pom.xml.
         <dependency>
             <groupId>com.gmail.picono435</groupId>
             <artifactId>picojobs</artifactId>
-            <version>1.0-alpha</version>
+            <version>VERSION</version>
         </dependency>
     </dependencies>
 ```
 
 ### Import using Gradle
 To import PicoJobs API using Gradle, just add the following code to your build.gradle.
+Replace `VERSION` with the version in the top of this page.
 ```gradle
 repositories {
     maven {
@@ -37,7 +39,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.gmail.picono435:picojobs:1.0-alpha'
+    implementation 'com.gmail.picono435:picojobs:VERSION'
 }
 ```
 
