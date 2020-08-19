@@ -1,7 +1,7 @@
 [discordImg]: https://img.shields.io/discord/604323688761917471.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://discord.gg/wQj53Hy
 
-[spigotImg]: https://img.shields.io/static/v1?label=Download%20from%20Spigot&message=1.0-alpha-1&color=%3CCOLOR%3E
+[spigotImg]: https://img.shields.io/static/v1?label=Download%20from%20Spigot&message=1.0-alpha-1b&color=%3CCOLOR%3E
 [spigot]: https://www.spigotmc.org/resources/picojobs-free.82784/
 
 [licenseImg]: https://img.shields.io/github/license/Picono435/PicoJobs.svg
