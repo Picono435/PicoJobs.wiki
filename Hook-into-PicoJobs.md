@@ -21,8 +21,8 @@ Replace `VERSION` with the version in the top of this page.
     </repositories>
     <dependencies>
         <dependency>
-            <groupId>com.gmail.picono435</groupId>
-            <artifactId>picojobs</artifactId>
+            <groupId>com.github.picono435</groupId>
+            <artifactId>PicoJobs</artifactId>
             <version>VERSION</version>
         </dependency>
     </dependencies>
@@ -39,7 +39,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.gmail.picono435:picojobs:VERSION'
+    implementation 'com.github.picono435:PicoJobs:VERSION'
 }
 ```
 
