@@ -8,6 +8,6 @@ This permission is required for use the command /jobs, speak with NPCs (Premium 
 ### picojobs.job.jobname
 This permission is required to get jobs that has the option require-permission setted to true. **RECOMMENDED TO: VIPs**
 
-### picojobs.admin [SOON]
+### picojobs.admin
 This permission is required to use the command /jobsadmin **RECOMMENDED TO: ADMINs**
 
