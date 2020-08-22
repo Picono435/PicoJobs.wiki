@@ -36,9 +36,11 @@ In this configuration you can change the action that will run when you click in 
 * need-work:
     * salary - Get the salary of the player
     * acceptwork- Accept the work
+    * leavejob - Leaves the current job (it will lose half of the salary and reset the rest)
     * none - Makes nothing
 * has-work:
     * salary - Get the salary of the player
+    * leavejob - Leaves the current job (it will lose half of the salary and reset the rest)
     * none - Makes nothing
 #### Items Configuration Section : Material
 In this configuration you can change the material of the item
