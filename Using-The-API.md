@@ -104,10 +104,10 @@ public class EconomyExample extends EconomyImplementation {
 
 ### Registering the economy implementation
 ```java
-# Registering normally
+// Registering normally
 PicoJobsAPI.registerEconomy(new EconomyExample());
 
-# Registering &  detecting if it was successfully registered or not
+// Registering &  detecting if it was successfully registered or not
 if(PicoJobsAPI.registerEconomy(new EconomyExample())) {
     // The required plugin was found and the economy implementation was successfully registered
 } else {
