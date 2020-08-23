@@ -8,4 +8,11 @@ Our plugin have three built-in Economy Types:
 * EXP - Use the minecraft EXP levels (https://minecraft.gamepedia.com/Experience)
 * TOKEN_MANAGER - Use the TokensManager economy (https://www.spigotmc.org/resources/tokenmanager.8610/)
 
+**Have a plugin suggestion for we add here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
+
+External plugins Economy Types:
+_NONE_
+
+**Want to add your plugin here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
+
 If you are a plugin developer you can create your own economy implementation very easily, check [this](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-economy-implementation) part of the wiki to know how to do it.
