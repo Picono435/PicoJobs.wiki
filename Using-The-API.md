@@ -63,3 +63,54 @@ if(job.getType() == Type.BREAK) {
     // This is not a job of the type break
 }
 ```
+
+## Adding your own Economy Implementation
+A economy implementation is used to add a economy type, the plugin have these built-in economy types: VAULT, POINTS, TOKEN_MANAGER & EXP. For more information about what are these economy implementations check [this](https://github.com/Picono435/PicoJobs/wiki/Economy-Types).
+
+### Creating the economy implementation class
+```java
+import org.bukkit.Bukkit;
+import org.bukkit.entity.Player;
+import com.gmail.picono435.picojobs.api.EconomyImplementation;
+
+public class EconomyExample extends EconomyImplementation {
+	
+	public EconomyExample() {
+		this.requiredPlugin = Bukkit.getPluginManager().getPlugin("PluginExample");
+	}
+	
+	@Override
+	public String getName() {
+		return "ECONOMY_EXAMPLE";
+	}
+
+	@Override
+	public double getBalance(Player player) {
+		// Return the balance
+		return 0;
+	}
+
+	@Override
+	public void deposit(Player player, double amount) {
+		// Deposit the balance
+	}
+
+	@Override
+	public void withdraw(Player player, double amount) {
+		// Withdraw the balance
+	}
+}
+```
+
+### Registering the economy implementation
+```java
+# Registering normally
+PicoJobsAPI.registerEconomy(new EconomyExample());
+
+# Registering &  detecting if it was successfully registered or not
+if(PicoJobsAPI.registerEconomy(new EconomyExample())) {
+    // The required plugin was found and the economy implementation was successfully registered
+} else {
+    // The required plugin was not found so the economy implementation was not registered
+}
+```
