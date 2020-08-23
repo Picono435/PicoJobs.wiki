@@ -17,4 +17,5 @@
         * [Get player job](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get-player-job)
         * [Get job by name](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get-job-by-name)
         * [Get & Compare the job type](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get--compare-the-job-type)
+        * [Economy Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-economy-implementation)
   * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
