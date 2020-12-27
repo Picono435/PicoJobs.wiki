@@ -7,7 +7,7 @@ This type is fired when you kill a player.
 Required fields:
 * kills - The kills that you want to be needed (it changes with the frequency)
 Optional fields:
-* kill-job - The job that you want that the person kills [default = "all"]
+* job-whitelist - The jobs that you want to be needed to get killed(it will become blacklist if use-whitelist is setted to false)
 
 ### break
 This type is fired when you break a block.
@@ -74,3 +74,11 @@ Optional fields:
 This type is fired when you take milk from a cow.
 Required fields:
 * buckets - The buckets that you want to be needed (it changes with the frequency)
+
+### KILL_ENTITY
+This type is fired when you kill a entity.
+Required fields:
+* kills - The kills that you want to be needed (it changes with the frequency)
+Optional fields:
+* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
+* entity-whitelist - The entities that you want to be killed (it will become blacklist if use-whitelist is setted to false)
