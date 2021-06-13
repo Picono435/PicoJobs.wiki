@@ -1,84 +1,60 @@
-In this page you will see a full list of types of jobs and what they do.
+
+On this page, you will see a full list of types of jobs and what they do.
 
 # Types Of Jobs
 
-### kill
+### KILL
 This type is fired when you kill a player.
-Required fields:
-* kills - The kills that you want to be needed (it changes with the frequency)
-Optional fields:
-* job-whitelist - The jobs that you want to be needed to get killed(it will become blacklist if use-whitelist is setted to false)
+Whitelist Values: jobs
 
-### break
+### BREAK
 This type is fired when you break a block.
-Required fields:
-* blocks- The blocks that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the block-whitelist will become the blacklist. [default = false, requires = block-whitelist]
-* block-whitelist - The blocks that you want to be broken (it will become blacklist if use-whitelist is setted to false)
+Whitelist Values: blocks
 
-### fishing
+### FISHING
 This type is fired when you fish a fish.
-Required fields:
-* fish - The fish that you want to be needed (it changes with the frequency)
+Whitelist Values: items
 
-### place
+### PLACE
 This type is fired when you place a block.
-Required fields:
-* blocks - The blocks that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the block-whitelist will become the blacklist. [default = false, requires = block-whitelist]
-* block-whitelist - The blocks that you want to be placed (it will become blacklist if use-whitelist is setted to false)
+Whitelist Values: blocks
 
-### craft
-This type is fired when you craft a item.
-Required fields:
-* items - The items that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
+### CRAFT
+This type is fired when you craft an item.
+Whitelist Values: items
 
-### smelt
-This type is fired when you smelt a item.
-Required fields:
-* items - The items that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
+### TAME
+This type is fired when you tame an entity.
+Whitelist Values: entities
 
-### eat
-This type is fired when you eat a food.
-Required fields:
-* food - The amount of food that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
+### SHEAR
+This type is fired when you shear an entity.
+Whitelist Values: color
 
-### enchanting
-This type is fired when you enchant a item.
-Required fields:
-* items - The items that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
+### FILL
+This type is fired when you fill a bucket.
+Whitelist Values: liquids
 
-### repair
-This type is fired when you repair a item.
-Required fields:
-* items - The items that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* item-whitelist - The items that you want to be crafted (it will become blacklist if use-whitelist is setted to false)
+### SMELT
+This type is fired when you smelt an item.
+Whitelist Values: items
 
-### milk
-This type is fired when you take milk from a cow.
-Required fields:
-* buckets - The buckets that you want to be needed (it changes with the frequency)
+### EAT
+This type is fired when you eat food.
+Whitelist Values: items
+
+### ENCHANTING
+This type is fired when you enchant an item.
+Whitelist Values: items
+
+### REPAIR
+This type is fired when you repair an item.
+Whitelist Values: items
+
+### MILK
+This type is fired when you take milk from a animal.
+Whitelist Values: none
 
 ### KILL_ENTITY
-This type is fired when you kill a entity.
-Required fields:
-* kills - The kills that you want to be needed (it changes with the frequency)
-Optional fields:
-* use-whitelist - If you want to use the whitelist or not. If you don't want to use the whitelist the item-whitelist will become the blacklist. [default = false, requires = item-whitelist]
-* entity-whitelist - The entities that you want to be killed (it will become blacklist if use-whitelist is setted to false)
+This type is fired when you kill an entity.
+Whitelist Values: entities
