@@ -48,7 +48,7 @@ The display name is just a display configuration and it is used when it's necess
 The tag option is not used through the plugin by default, but it can be an important feature if you use the placeholder %jobplayer_tag%.
 
 ### type
-The type setting is the most important option in the entire jobs configuration. This little setting will decide what event will fire and make the [method](https://github.com/) grow up! A list of values that you can set here can be found on the [Types of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page.
+The type setting is the most important option in the entire jobs configuration. This little setting will decide what event will fire and make the [method](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#method) grow up! A list of values that you can set here can be found on the [Types of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page.
 
 ### method
 The method configuration is the main value to set the number of required things that you need to do to complete your work. An example of this value can be the number of items that you want to be crafted. This value will be automatically changed depending on the method-frequency and the number of works that the player is already done.
@@ -63,13 +63,13 @@ The salary configuration is similar to the method as it depends on a frequency t
 The max-salary is a newly added option that makes the amount of money that you can earn have a limit. Like this, you will not earn trillions of money by staying 100 hours working xD.
 
 ### salary-frequency
-The salary frequency is responsible to change the amount of salary that a player can earn after each job. It changes the [salary]() option directly with this count: `amount of works done * salary setting * salary-frequency`
+The salary frequency is responsible to change the amount of salary that a player can earn after each job. It changes the [salary](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#salary) option directly with this count: `amount of works done * salary setting * salary-frequency`
 
 ### method-frequency
-The method frequency is responsible to change the method that a player needs to do for each job. It changes the [method]() option directly with this count: `amount of works done * method setting * method-frequency`
+The method frequency is responsible to change the method that a player needs to do for each job. It changes the [method](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#method) option directly with this count: `amount of works done * method setting * method-frequency`
 
 ### economy
-The economy option is an important setting for people that want to customize their server in the best way. This option allows you to change the things that you will earn when you finish your job, following the [salary]() rules.
+The economy option is an important setting for people that want to customize their server in the best way. This option allows you to change the things that you will earn when you finish your job, following the [salary](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#salary) rules.
 
 ### use-whitelist
 The use-whitelist option is what says if the job will have a WHITELIST or a BLACKLIST, when this option is set to true it will be a whitelist when is set to false it will be a blacklist.
