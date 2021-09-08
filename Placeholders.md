@@ -8,11 +8,11 @@ This page is just to show up the built-in placeholders that can be used using [P
 **Type:** `player`
 
 ### %jobplayer_tag%
-**Returns:** the player tag
+**Returns:** the player tag<br>
 **Type:** `player`
 
 ### %jobplayer_work%
-**Returns:** the formatted work message (what is required to do to complete the work)
+**Returns:** the formatted work message (what is required to do to complete the work)<br>
 **Type:** `player`
 
 ### %jobplayer_salary%
