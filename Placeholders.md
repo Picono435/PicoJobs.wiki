@@ -4,7 +4,7 @@ This page is just to show up the built-in placeholders that can be used using [P
 # List of Placeholders
 
 ### %jobplayer_job%
-**Returns:** the player job
+**Returns:** the player job<br>
 **Type:** `player`
 
 ### %jobplayer_tag%
