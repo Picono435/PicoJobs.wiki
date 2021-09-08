@@ -1,5 +1,4 @@
 This page is just to show up the built-in placeholders that can be used using [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) in other plugins and used in the plugin configurations without any requirements.
-%jobplayer_job%, %jobplayer_tag%, %jobplayer_work%, %jobplayer_salary%, %jobplayer_working%
 
 # List of Placeholders
 
