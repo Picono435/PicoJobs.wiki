@@ -1,8 +1,8 @@
-In this page you will be able to learn about the economy types.
+On this page, you will be able to learn about the economy types.
 
 # Economy Types
 
-Our plugin have three built-in Economy Types:
+Our plugin have four built-in Economy Types:
 * VAULT - Use Vault plugin in order to get the economy plugin (https://www.spigotmc.org/resources/vault.34315/)
 * POINTS - Use PlayerPoints economy (https://www.spigotmc.org/resources/playerpoints.80745/)
 * EXP - Use the minecraft EXP levels (https://minecraft.gamepedia.com/Experience)
