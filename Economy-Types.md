@@ -7,6 +7,8 @@ Our plugin have four built-in Economy Types:
 * POINTS - Use PlayerPoints economy (https://www.spigotmc.org/resources/playerpoints.80745/)
 * EXP - Use the minecraft EXP levels (https://minecraft.gamepedia.com/Experience)
 * TOKEN_MANAGER - Use the TokensManager economy (https://www.spigotmc.org/resources/tokenmanager.8610/)
+* ITEM - Give items to the player (Requires array configuration in the job named: items)
+* COMMAND - Run command in the console (Requires array configuration in the job named: commands)
 
 **Have a plugin suggestion for we add here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
 
