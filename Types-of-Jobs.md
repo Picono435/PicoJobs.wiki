@@ -55,6 +55,14 @@ Whitelist Values: items
 This type is fired when you take milk from a animal.
 Whitelist Values: none
 
+### MOVE
+This type is fired when you move.
+Whitelist Values: blocks
+
+### TRADE
+This type is fired when you trade with a villager.
+Whitelist Values: items
+
 ### KILL_ENTITY
 This type is fired when you kill an entity.
 Whitelist Values: entities
