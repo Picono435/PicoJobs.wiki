@@ -20,7 +20,7 @@ Let's start first we want to go to the main directory of the plugin (plugins/Pic
     hunter:
 	    displayname: "&eHunter"
 	    tag: "&e[H]"
-	    type: "kill_entity"
+	    types: [KILL_ENTITY]
 	    method: 10
 	    require-permission: false
 	    salary: 1053
@@ -42,13 +42,13 @@ Let's start first we want to go to the main directory of the plugin (plugins/Pic
 Let's go through this configuration step by step.
 
 ### displayname
-The display name is just a display configuration and it is used when it's necessary to make the job name appear in a pretty way. It is colour-supported you should change to be like you like.
+The display name is just a display configuration and it is used when it's necessary to make the job name appear in a pretty way. It is colour-supported you should change it to be like you like.
 
 ### tag
 The tag option is not used through the plugin by default, but it can be an important feature if you use the placeholder %jobplayer_tag%.
 
-### type
-The type setting is the most important option in the entire jobs configuration. This little setting will decide what event will fire and make the [method](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#method) grow up! A list of values that you can set here can be found on the [Types of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page.
+### types
+The types setting is the most important option in the entire job configuration. This little setting will decide what event will fire and make the [method](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#method) grow up! A list of values that you can set here can be found on the [Types of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page.
 
 ### method
 The method configuration is the main value to set the number of required things that you need to do to complete your work. An example of this value can be the number of items that you want to be crafted. This value will be automatically changed depending on the method-frequency and the number of works that the player is already done.
@@ -57,7 +57,7 @@ The method configuration is the main value to set the number of required things 
 This configuration will only be useful in some cases, it basically makes it so you can only get this job with specific permission. You can see a full list of permissions on the [Permissions](https://github.com/Picono435/PicoJobs/wiki/Permissions) page
 
 ### salary
-The salary configuration is similar to the method as it depends on a frequency too. Salary is what sets the amount of money you will earn when you complete your work. This value will be automatically changed depending on the salary-frequency and the number of works that the player is already done.
+The salary configuration is similar to the method as it depends on frequency too. Salary is what sets the amount of money you will earn when you complete your work. This value will be automatically changed depending on the salary-frequency and the number of works that the player is already done.
 
 ### max-salary
 The max-salary is a newly added option that makes the amount of money that you can earn have a limit. Like this, you will not earn trillions of money by staying 100 hours working xD.
