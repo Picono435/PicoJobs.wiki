@@ -79,3 +79,15 @@ This is the whitelist of the job, this option accepts a list of strings that can
 
 ### work-message
 The work message is used to set the work message of this job, this message can be found in many places of the job. This overrides the settings in the language file.
+
+### gui.slot
+The slot setting allows you to set the slot where the job will appear in the Choose Jobs Menu.
+
+### gui.item
+The item setting allows you to set the item that the job will appear as in the Choose Jobs Menu.
+
+### gui.item-data
+The item setting allows you to set the item data that the job will appear as in the Choose Jobs Menu. Please keep in mind that this version is only used in LEGACY versions so versions older than 1.13.
+
+### gui.enchanted
+The enchanted setting allows you to set if the item is enchanted or not in the Choose Jobs Menu. This setting will add an enchantment to the item but it will be removed from the lore.
