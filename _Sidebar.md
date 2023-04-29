@@ -20,6 +20,6 @@
         * [Get job by name](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get-job-by-name)
         * [Get & Compare the job type](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get--compare-the-job-type)
         * [Economy Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-economy-implementation)
-        * [Economy Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-work-zone-implementation)
+        * [Work Zone Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-work-zone-implementation)
   * [Common Issues](https://github.com/Picono435/PicoJobs/wiki/Common-Issues)
   * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
