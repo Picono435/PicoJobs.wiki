@@ -9,6 +9,7 @@
     * [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs)
     * [Permissions](https://github.com/Picono435/PicoJobs/wiki/Permissions)
     * [Economy Types](https://github.com/Picono435/PicoJobs/wiki/Economy-Types)
+    * [Work Zones](https://github.com/Picono435/PicoJobs/wiki/Work-Zones)
   * [Development API](https://github.com/Picono435/PicoJobs/wiki/Hook-into-PicoJobs)
     * [Hook into PicoJobs](https://github.com/Picono435/PicoJobs/wiki/Hook-into-PicoJobs)
     * [Using the API](https://github.com/Picono435/PicoJobs/wiki/Using-The-API)
