@@ -4,7 +4,7 @@ Let's start! Down here you will be able to see all the topics in order of what y
 
 ## Topics:
 
-* [Home](https://github.com/Picono435/PicoJobs/wiki/Home)
+  * [Home](https://github.com/Picono435/PicoJobs/wiki/Home)
   * [Installation](https://github.com/Picono435/PicoJobs/wiki/Installation)
   * [Placeholders](https://github.com/Picono435/PicoJobs/wiki/Placeholders)
   * [Configuration](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job)
@@ -13,6 +13,7 @@ Let's start! Down here you will be able to see all the topics in order of what y
     * [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs)
     * [Permissions](https://github.com/Picono435/PicoJobs/wiki/Permissions)
     * [Economy Types](https://github.com/Picono435/PicoJobs/wiki/Economy-Types)
+    * [Work Zones](https://github.com/Picono435/PicoJobs/wiki/Work-Zones)
   * [Development API](https://github.com/Picono435/PicoJobs/wiki/Hook-into-PicoJobs)
     * [Hook into PicoJobs](https://github.com/Picono435/PicoJobs/wiki/Hook-into-PicoJobs)
     * [Using the API](https://github.com/Picono435/PicoJobs/wiki/Using-The-API)
@@ -23,5 +24,6 @@ Let's start! Down here you will be able to see all the topics in order of what y
         * [Get job by name](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get-job-by-name)
         * [Get & Compare the job type](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#get--compare-the-job-type)
         * [Economy Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-economy-implementation)
+        * [Work Zone Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-work-zone-implementation)
   * [Common Issues](https://github.com/Picono435/PicoJobs/wiki/Common-Issues)
-  * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)ions)
+  * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
