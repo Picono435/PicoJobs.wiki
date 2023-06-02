@@ -1,3 +1,5 @@
+**Only in DEVELOPMENT BUILDS (STILL IN EXPERIMENTAL)**
+
 On this page, you will be able to learn about what are economy types and what they are used for.
 
 Economy Types is an internal feature that helps administrators to make PicoJobs hook into different economy plugins. Economy Types can also include some vanilla economy features.
@@ -10,7 +12,7 @@ Our plugin built-in Work Zones:
 * WORLDGUARD - Only allow work in specific regions ([WorldGuard Plugin](https://dev.bukkit.org/projects/worldguard)) | String List - regions (names)
 * GRIEFPREVENTION - Only allow work in specific claims ([GriefPrevention Plugin](https://www.spigotmc.org/resources/griefprevention.1884/)) | Long List - claims (ids)
 * GRIEFDEFENDER - Only allow work in specific claims ([GriefDefender Plugin](https://www.spigotmc.org/resources/1-12-2-1-19-4-griefdefender-claim-plugin-grief-prevention-protection.68900/)) | String List - claims (ids)
-* TOWNY - Only allow work in specific towns ([TownyAdvanced Plugin]https://www.spigotmc.org/resources/towny-advanced.72694/)) | String List - towns (names)
+* TOWNY - Only allow work in specific towns ([TownyAdvanced Plugin](https://www.spigotmc.org/resources/towny-advanced.72694/)) | String List - towns (names)
 
 
 **Have a plugin suggestion for us to add here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
