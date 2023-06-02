@@ -1,4 +1,6 @@
-On this page, you will be able to learn about the economy types.
+On this page, you will be able to learn about what are economy types and what they are used for.
+
+Economy Types is an internal feature that helps administrators to make PicoJobs hook into different economy plugins. Economy Types can also include some vanilla economy features.
 
 # Economy Types
 
