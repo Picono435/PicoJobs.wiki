@@ -1,4 +1,4 @@
-**Only in DEVELOPMENT BUILDS (STILL IN EXPERIMENTAL)**
+**ONLY IN DEVELOPMENT BUILDS (STILL IN EXPERIMENTAL)**
 
 On this page, you will be able to learn about what are economy types and what they are used for.
 
