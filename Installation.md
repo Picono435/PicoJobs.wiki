@@ -7,4 +7,4 @@ This page is very important for people that are new using spigot plugins! Here y
 
 **Tutorial:**
 1. Move the file of the plugin (its usually named PicoJobs-VERSION) to the plugins folder of the server root
-2. Start the server and change your configurations!
+2. Start the server and change your configurations that can be find in `plugins/PicoJobs`!
