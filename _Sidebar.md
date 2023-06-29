@@ -7,6 +7,7 @@
     * [Creating and Editing a Job](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job)
     * [Editing GUIs](https://github.com/Picono435/PicoJobs/wiki/Editing-GUIs)
     * [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs)
+        * [Whitelist Types](https://github.com/Picono435/PicoJobs/wiki/Types-of-Jobs#whitelist-types)
     * [Permissions](https://github.com/Picono435/PicoJobs/wiki/Permissions)
     * [Economy Types](https://github.com/Picono435/PicoJobs/wiki/Economy-Types)
     * [Work Zones](https://github.com/Picono435/PicoJobs/wiki/Work-Zones)
