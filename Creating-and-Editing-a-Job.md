@@ -29,7 +29,7 @@ Let's start first we want to go to the main directory of the plugin (plugins/Pic
 	    method-frequency: 0.4
 	    economy: VAULT
 	    use-whitelist: true
-	    whitelist: ["COW", "PIG", "CHICKEN", "SHEEP"]
+	    whitelist: ["minecraft:cow", "minecraft:pig", "minecraft:chicken", "minecraft:sheep"]
 	    work-message: "kill %a% animals"
 	    gui:
 	    	slot: 11
@@ -75,7 +75,8 @@ The economy option is an important setting for people that want to customize the
 The use-whitelist option is what says if the job will have a WHITELIST or a BLACKLIST, when this option is set to true it will be a whitelist when is set to false it will be a blacklist.
 
 ### whitelist
-This is the whitelist of the job, this option accepts a list of strings that can be jobs, materials, items, blocks mostly everything! You can see what is accepted for each type in the [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page
+**NOTE:** A recent change to how PicoJobs work require a specific format in each whitelist type. Please check it in [this](https://github.com/Picono435/PicoJobs/wiki/Types-of-Jobs#whitelist-types) wiki page.
+This is the whitelist of the job, this option accepts a list of strings that can be jobs, items, blocks etc...! You can see what is accepted for each type in the [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page
 
 ### work-message
 The work message is used to set the work message of this job, this message can be found in many places of the job. This overrides the settings in the language file.
