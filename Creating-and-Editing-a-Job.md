@@ -75,7 +75,7 @@ The economy option is an important setting for people that want to customize the
 The use-whitelist option is what says if the job will have a WHITELIST or a BLACKLIST, when this option is set to true it will be a whitelist when is set to false it will be a blacklist.
 
 ### whitelist
-**NOTE:** Because of a recent change to how PicoJobs works, whitelist values require a specific format in each whitelist type. Please check it in [this](https://github.com/Picono435/PicoJobs/wiki/Types-of-Jobs#whitelist-types) wiki page.<br>
+#### NOTE: Because of a recent change to how PicoJobs works, whitelist values require a specific format in each whitelist type. Please check it in [this](https://github.com/Picono435/PicoJobs/wiki/Types-of-Jobs#whitelist-types) wiki page.
 This is the whitelist of the job, this option accepts a list of strings that can be jobs, items, blocks etc...! You can see what is accepted for each type in the [Types Of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page
 
 ### work-message
