@@ -66,3 +66,7 @@ Whitelist Values: items
 ### KILL_ENTITY
 This type is fired when you kill an entity.
 Whitelist Values: entities
+
+### STRIP_LOGS
+This type is fired when you strip a log or wood.
+Whitelist Values: blocks
