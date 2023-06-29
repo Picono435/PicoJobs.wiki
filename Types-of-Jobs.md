@@ -72,7 +72,7 @@ This type is fired when you strip a log or wood.<br>
 Whitelist Values: blocks
 
 # Whitelist Types
-**ATTENTION:** New releases starting as of 29/06/2023 (version to be decided) require to have any job whitelist formatted in a specific way. Not following the required format will cause errors in your server.
+**ATTENTION:** New releases starting as of 29/06/2023 (v1.0-pre) require to have any job whitelist formatted in a specific way. Not following the required format will cause errors in your server.
 
 ### ITEM
 Any minecraft or modded item.<br>
