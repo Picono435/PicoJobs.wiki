@@ -51,7 +51,7 @@ Whitelist Values: items
 This type is fired when you repair an item.
 Whitelist Values: items
 
-### MILK
+### FILL_ENTITY
 This type is fired when you take milk from a animal.
 Whitelist Values: none
 
