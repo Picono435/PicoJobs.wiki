@@ -23,4 +23,5 @@
         * [Economy Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-economy-implementation)
         * [Work Zone Implementation](https://github.com/Picono435/PicoJobs/wiki/Using-The-API#adding-your-own-work-zone-implementation)
   * [Common Issues](https://github.com/Picono435/PicoJobs/wiki/Common-Issues)
+  * [Release Cycle and Version Information](https://github.com/Picono435/PicoJobs/wiki/Release-Cycle-and-Version-Information)
   * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
