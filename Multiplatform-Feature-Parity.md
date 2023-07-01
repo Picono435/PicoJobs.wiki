@@ -25,4 +25,5 @@ There are other features that do not work in all platforms. Here is a small tabl
 | Allowed commands after player level (amount of works done) |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
 | Command language configured aliases                        |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
 | PlaceholderAPI support<sup>1</sup>                         |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
+
 <sup>1</sup> - Different platforms support different placeholder APIs please check this wiki page for more information.
