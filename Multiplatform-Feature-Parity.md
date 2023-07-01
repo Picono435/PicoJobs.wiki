@@ -18,7 +18,7 @@ Works with all job types but:
 * TRADE
 * STRIP_LOGS (untested)
 
-# Other Feature Parity
+# Other Features Parity
 There are other features that do not work in all platforms. Here is a small table that shows features that do not work with specific platforms.
 |                        Feature                             | Bukkit/Spigot |  Forge  | Fabric/Quilt | Nukkit | Sponge |
 |------------------------------------------------------------|:-------------:|:-------:|:------------:|:------:|:------:|
