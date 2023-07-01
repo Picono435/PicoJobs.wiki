@@ -26,4 +26,4 @@ There are other features that do not work in all platforms. Here is a small tabl
 | Command language configured aliases                        |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
 | PlaceholderAPI support<sup>1</sup>                         |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
 
-<sup>1</sup> - Different platforms support different placeholder APIs please check this wiki page for more information.
+<sub>1</sub> - Different platforms support different placeholder APIs please check this wiki page for more information.
