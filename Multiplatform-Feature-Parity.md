@@ -1,3 +1,5 @@
+#### This page is still on works and it should not be seen as a final version. DO NOT TRUST THIS PAGE
+
 # Job Types Parity
 Because of how different platform works there are some platforms that do not support some job types. Here is a list of platforms and what job types they work with.
 ### Bukkit
@@ -15,3 +17,12 @@ Works with all job types but:
 * SHEAR
 * TRADE
 * STRIP_LOGS (untested)
+
+# Other Feature Parity
+There are other features that do not work in all platforms. Here is a small table that shows features that do not work with specific platforms.
+|                        Feature                             | Bukkit/Spigot |  Forge  | Fabric/Quilt | Nukkit | Sponge |
+|------------------------------------------------------------|:-------------:|:-------:|:------------:|:------:|:------:|
+| Allowed commands after player level (amount of works done) |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
+| Command language configured aliases                        |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
+| PlaceholderAPI support<sup>1</sup>                         |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
+<sup>1</sup> - Different platforms support different placeholder APIs please check this wiki page for more information.
