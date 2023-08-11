@@ -35,11 +35,10 @@ _Built-In. No action required._
 ### Forge
 Only default placeholders are supported.
 
-### Sponge
-[Sponge Built-In Placeholders API](https://docs.spongepowered.org/stable/en/plugin/placeholders/index.html)<br>
-_Built-In. No action required._
-
 ### Nukkit
 [Nukkit PlaceholderAPI plugin](https://cloudburstmc.org/resources/placeholderapi.104/)<br>
 _Server administrator plugin installation required._
 
+### Sponge
+[Sponge Built-In Placeholders API](https://docs.spongepowered.org/stable/en/plugin/placeholders/index.html)<br>
+_Built-In. No action required._
