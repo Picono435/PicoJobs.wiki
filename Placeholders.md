@@ -25,21 +25,21 @@ This page is just to show up the built-in placeholders that can be used using [o
 # Placeholders in Different platforms
 
 ### Bukkit
-[Spigot PlaceholderAPI plugin](https://www.spigotmc.org/resources/placeholderapi.6245/)
+[Spigot PlaceholderAPI plugin](https://www.spigotmc.org/resources/placeholderapi.6245/)<br>
 _Server administrator plugin installation required._
 
 ### Fabric & Quilt
-[PB4 PlaceholderAPI](https://placeholders.pb4.eu)
+[PB4 PlaceholderAPI](https://placeholders.pb4.eu)<br>
 _Built-In. No action required._
 
 ### Forge
 Only default placeholders are supported.
 
 ### Sponge
-[Sponge Built-In Placeholders API](https://docs.spongepowered.org/stable/en/plugin/placeholders/index.html)
+[Sponge Built-In Placeholders API](https://docs.spongepowered.org/stable/en/plugin/placeholders/index.html)<br>
 _Built-In. No action required._
 
 ### Nukkit
-[Nukkit PlaceholderAPI plugin](https://cloudburstmc.org/resources/placeholderapi.104/)
+[Nukkit PlaceholderAPI plugin](https://cloudburstmc.org/resources/placeholderapi.104/)<br>
 _Server administrator plugin installation required._
 
