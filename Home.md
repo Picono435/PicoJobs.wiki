@@ -1,3 +1,5 @@
+### THIS DOCUMENTATION IS UNDER WORK FOR A MULTI PLATFORM VERSION, Some things might not be the same as your installed version
+
 Welcome to the PicoJobs wiki, here you will find everything that you need to do in order to the plugin work in your server!
 
 Let's start! Down here you will be able to see all the topics in order of what you need to do to accomplish the correct installation and usage of PicoJobs plugin.
