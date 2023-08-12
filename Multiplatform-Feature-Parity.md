@@ -27,7 +27,7 @@ Works with all job types but:
 There are other features that do not work in all platforms. Here is a small table that shows features that do not work with specific platforms.
 |                        Feature                             | Bukkit/Spigot |  Forge  | Fabric/Quilt | Nukkit | Sponge |
 |------------------------------------------------------------|:-------------:|:-------:|:------------:|:------:|:------:|
-| Allowed commands after player level (amount of works done) |        ✓      |   ✗    |       ✗      |    ✓   |   ✗   |
+| Allowed commands after player level (amount of works done) |        ✓      |   ✗    |       ✗      |    ✓   |   ✓   |
 | Command language configured aliases                        |        ✓      |   ✗    |       ✗      |    ✓   |   ✓   |
 | PlaceholderAPI support<sup>1</sup>                         |        ✓      |   ✗    |       ✓      |    ✓   |   ✓   |
 
