@@ -16,7 +16,12 @@ Works with all job types but:
 * TAME
 * SHEAR
 * TRADE
-* STRIP_LOGS (untested)
+
+### Sponge
+Works with all job types but:
+* EAT
+* FILL_ENTITY
+* FILL
 
 # Other Features Parity
 There are other features that do not work in all platforms. Here is a small table that shows features that do not work with specific platforms.
