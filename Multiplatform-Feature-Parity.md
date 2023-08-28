@@ -32,5 +32,5 @@ There are other features that do not work in all platforms. Here is a small tabl
 | PlaceholderAPI support<sup>1</sup>                         |        ✓      |   ✗    |       ✓      |    ✓   |   ✓   |
 | Plugin Auto Update<sup>2</sup>                             |        ✓      |   ✗    |       ✗      |    ✗   |   ✗   |
 
-<sup>1</sup> - Different platforms support different placeholder APIs please check [this](https://github.com/Picono435/PicoJobs/wiki/Placeholders) wiki page for more information.
+<sup>1</sup> - Different platforms support different placeholder APIs please check [this](https://github.com/Picono435/PicoJobs/wiki/Placeholders) wiki page for more information.<br>
 <sup>2</sup> - This is a configurable option and can be easily disabled in the config.yml
