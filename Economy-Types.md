@@ -12,7 +12,7 @@ Our plugin have four built-in Economy Types:
 * ITEM - Give items to the player (Minecraft Vanila) | String List - items
 * COMMAND - Run command in the console (Minecraft Vanilla) | String List - commands
 
-**Have a plugin suggestion for we add here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
+**Have a plugin suggestion to add here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
 
 External plugins Economy Types:
 _NONE_
