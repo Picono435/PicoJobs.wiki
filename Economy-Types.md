@@ -17,7 +17,7 @@ Our plugin have four built-in Economy Types:
 External plugins Economy Types:
 _NONE_
 
-There is also the **DEFAULT** economy type which will automatically redirect to the default economy implementation of the platform you are running the plugin in. For example in Sponge the DEEFAULT economy implementation will redirect to VAULT.
+There is also the **DEFAULT** economy type which will automatically redirect to the default economy implementation of the platform you are running the plugin in. For example in Bukkit the DEEFAULT economy implementation will redirect to VAULT.
 
 **Want to add your plugin here? Send us in our [discord](https://discord.gg/wQj53Hy) or send an issue in the GitHub!**
 
