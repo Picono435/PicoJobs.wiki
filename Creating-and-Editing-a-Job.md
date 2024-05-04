@@ -41,10 +41,8 @@ Let's start first we want to go to the main directory of the plugin (plugins/Pic
 
 Let's go through this configuration step by step.
 
-<div class='conf' markdown='1'>
 ### displayname
 <span>The display name is just a display configuration and it is used when it's necessary to make the job name appear in a pretty way. It is colour-supported you should change it to be like you like.</span>
-</div>
 
 ### tag
 <span>The tag option is not used through the plugin by default, but it can be an important feature if you use the placeholder %jobplayer_tag%.</span>
