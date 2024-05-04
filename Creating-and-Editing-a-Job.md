@@ -45,7 +45,7 @@ Let's go through this configuration step by step.
 <span>The display name is just a display configuration and it is used when it's necessary to make the job name appear in a pretty way. It is colour-supported you should change it to be like you like.</span>
 
 ### tag
-The tag option is not used through the plugin by default, but it can be an important feature if you use the placeholder %jobplayer_tag%.
+<span>The tag option is not used through the plugin by default, but it can be an important feature if you use the placeholder %jobplayer_tag%.</span>
 
 ### types
 The types setting is the most important option in the entire job configuration. This little setting will decide what event will fire and make the [method](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#method) grow up! A list of values that you can set here can be found on the [Types of Jobs](https://github.com/Picono435/PicoJobs/wiki/Types-of-jobs) page.
