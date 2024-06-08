@@ -1,8 +1,8 @@
 **ONLY IN DEVELOPMENT BUILDS (STILL IN EXPERIMENTAL)**
 
-On this page, you will be able to learn about what are economy types and what they are used for.
+On this page, you will be able to learn about what are workzone types and what they are used for.
 
-Economy Types is an internal feature that helps administrators to make PicoJobs hook into different economy plugins. Economy Types can also include some vanilla economy features.
+Workzone Types is an internal feature that helps administrators to make PicoJobs better adapt to their servers. With the workzones features administrators are able to restrict the places where an action gets counted for a work. Workzones can hook into different plugins and mods aswell with some Vanilla features.
 
 # Workzone Types
 
