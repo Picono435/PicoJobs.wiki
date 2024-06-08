@@ -20,7 +20,7 @@ Let's start first we want to go to the main directory of the plugin (plugins/Pic
     hunter:
 	    displayname: "&eHunter"
 	    tag: "&e[H]"
-	    types: [KILL_ENTITY]
+	    types: [kill_entity, fill_entity]
 	    method: 10
 	    require-permission: false
 	    salary: 1053
@@ -29,13 +29,18 @@ Let's start first we want to go to the main directory of the plugin (plugins/Pic
 	    method-frequency: 0.4
 	    economy: VAULT
 	    use-whitelist: true
-	    whitelist: ["minecraft:cow", "minecraft:pig", "minecraft:chicken", "minecraft:sheep"]
+	    whitelist:
+	        kill_entity: ["minecraft:cow", "minecraft:pig", "minecraft:chicken", "minecraft:sheep"]
+	        fill_entity: ["minecraft:cow"]
 	    work-message: "kill %a% animals"
 	    gui:
 	    	slot: 11
 	    	item: "GOLDEN_SWORD"
 	    	item-data: 0
 	    	enchanted: false
+      	    	lore:
+	    	  - "&8Earn by hunting"
+	    	  - "&8 animals"
 
   
 
@@ -69,7 +74,10 @@ Let's go through this configuration step by step.
 <span>The method frequency is responsible to change the method that a player needs to do for each job. It changes the [method](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#method) option directly with this count: `amount of works done * method setting * method-frequency`</span>
 
 ### economy
-<span>The economy option is an important setting for people that want to customize their server in the best way. This option allows you to change the things that you will earn when you finish your job, following the [salary](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#salary) rules.</span>
+<span>The economy option is an important setting for people that want to customize their server in the best way. This option allows you to change the things that you will earn when you finish your job, following the [salary](https://github.com/Picono435/PicoJobs/wiki/Creating-and-Editing-a-Job#salary) rules. A list of valid options for this setting can be found in [this](https://github.com/Picono435/PicoJobs/wiki/Economy-Types) page of the wiki.</span>
+
+### workzone
+<span>The workzone option is an important setting for people that want to customize their server in the best way. This option allows you to restrict the areas where the plugin detects you are doing an action for a work. A list of valid options for this setting can be found in [this](https://github.com/Picono435/PicoJobs/wiki/Work-Zones) page of the wiki.</span>
 
 ### use-whitelist
 <span>The use-whitelist option is what says if the job will have a WHITELIST or a BLACKLIST, when this option is set to true it will be a whitelist when is set to false it will be a blacklist.</span>
@@ -92,3 +100,6 @@ Let's go through this configuration step by step.
 
 ### gui.enchanted
 <span>The enchanted setting allows you to set if the item is enchanted or not in the Choose Jobs Menu. This setting will add an enchantment to the item but it will be removed from the lore.</span>
+
+### gui.lore
+<span>The lore setting allows you to set the tooltip/lore of the item in the Choose Jobs Menu.</span>
