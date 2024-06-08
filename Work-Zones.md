@@ -4,7 +4,7 @@ On this page, you will be able to learn about what are economy types and what th
 
 Economy Types is an internal feature that helps administrators to make PicoJobs hook into different economy plugins. Economy Types can also include some vanilla economy features.
 
-# Economy Types
+# Workzone Types
 
 Our plugin built-in Work Zones:
 * BIOME - Only allow work in specific biomes (Minecraft Vanila) | String List - biomes (namespaces)
