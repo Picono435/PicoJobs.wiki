@@ -1,5 +1,5 @@
 ## Release Cycle
-Because this project is being developed only by me (Picono435) and other contributors that do it in their free time only feature requests and fixes for known issues can take days or even months. All official contributors rely on your donations to continue working and enhancing this project. Releases durations may vary between 1 year, 1 month or even a few days depending on the free time of our contributors.
+Because this project is being developed only by me (Picono435) and other contributors that do it in their free time, feature requests and fixes for known issues can take days or even months. All official contributors rely on your donations to continue working and enhancing this project. Releases durations may vary between 1 year, 1 month or even a few days depending on the free time of our contributors.
 
 ## Version Information
 To clarify some doubts related how versions are being named in our plugin I feel like it's better to clarify them.<br>
