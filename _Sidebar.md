@@ -27,4 +27,4 @@
   * [Links & Informations](https://github.com/Picono435/PicoJobs/wiki/Links-&-Informations)
 
 ### Migrations
-* [Migrate H2 Database to v2)(https://github.com/Picono435/PicoJobs/wiki/Migrating-H2-database-to-2.0)
+* [Migrate H2 Database to v2](https://github.com/Picono435/PicoJobs/wiki/Migrating-H2-database-to-2.0)
