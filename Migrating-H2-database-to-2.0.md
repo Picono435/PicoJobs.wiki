@@ -1,7 +1,7 @@
 When updating manually the plugin from version 1.0-beta7a to 1.0-pre a H2 database migration might be needed. In order to do so a SQL script will have to be created to work as an intermediate database between updates.<br>
 If you have auto-update enabled in the PicoJobs configuration this migration should be made automatically with no need to any adjustment by you.<br>
 
-_If you are willing to reset all the player data from PicoJobs you can just delete the PicoJobs/storage folder and let the plugin create a new one by restarting the server. If go through this root you can skip all the other explanation on how to fix the issue without deleting PicoJobs player data._
+_If you are willing to reset all the player data from PicoJobs you can just delete the PicoJobs/storage folder and let the plugin create a new one by restarting the server. If go through this root you can skip all the other explanation on how to fix the issue._
 
 A more manual and deeper explanation can be found in the H2 documentation page [Migration to 2.0](https://www.h2database.com/html/migration-to-v2.html).
 
