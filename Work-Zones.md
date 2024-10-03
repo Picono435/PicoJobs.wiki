@@ -1,5 +1,3 @@
-**ONLY IN DEVELOPMENT BUILDS (STILL IN EXPERIMENTAL)**
-
 On this page, you will be able to learn about what are workzone types and what they are used for.
 
 Workzone Types is an internal feature that helps administrators to make PicoJobs better adapt to their servers. With the workzones features administrators are able to restrict the places where an action gets counted for a work. Workzones can hook into different plugins and mods aswell with some Vanilla features.
